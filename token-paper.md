@@ -23,21 +23,21 @@ Most token projects raise funds by selling tokens to early investors or by creat
 
 ## Where each trade's fee goes
 
-Each trade pays a fee. We are weighing two ways to set it. The token would first trade on Arctide, where the fee would be a share of each trade, at most 14%. Arctide adds its own 0.25%. In IMOBX’s own design, the fee is fixed: US$10 on a buy and US$15 on a sell, whatever the size of the trade.
+Each trade would pay a fee. Two options for setting it are open. If the token trades on Arctide, the fee would be a share of each trade, at most 14%, plus Arctide’s own 0.25%. In IMOBX’s own design, the fee would be fixed: US$10 on a buy and US$15 on a sell, whatever the size of the trade.
 
-Either way, each fee divides in the same shares. On Arctide at 14%, it divides this way:
+Either way, each fee would be split the same way. On Arctide at 14%, it would divide like this:
 
-- 45% pays wages for the people hired to do the community's work.
-- 35% goes to the pool. The pool is the shared reserve through which the token changes hands.
+- 45% would pay wages for the people hired to do the community's work.
+- 35% would go to the pool. The pool is the shared reserve through which the token changes hands.
 - The rest, 20%, is still to be decided.
 
-For a trade of US$100, that is US$6.30 for wages, US$4.90 for the pool and US$2.80, the rest, still to be decided, out of a US$14 fee.
+For a trade of US$100, that would be US$6.30 for wages, US$4.90 for the pool and US$2.80, the rest, still to be decided, out of a US$14 fee.
 
-When IMOBX puts in the pool's starting funds, it holds three quarters of the pool, and its part of the pool's share goes to new houses. The rest goes to people who add their own funds to the pool.
+When IMOBX puts in the pool's starting funds, it would hold three quarters of the pool, and its part of the pool's share would go to new houses. The rest would go to people who add their own funds to the pool.
 
 ## How the token would open
 
-The token can open in two ways, and both stay possible.
+The token can open by either of two launch routes, and both stay possible.
 
 **A seeded pool.** IMOBX puts the pool's first funds in itself. The deeper the pool is, the more it can handle when trading opens.
 
