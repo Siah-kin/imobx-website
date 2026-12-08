@@ -2845,8 +2845,8 @@
           "Volume."
         ],
         [
-          "Cada negociação no mercado paga uma taxa em USDC. As taxas pagam quem fez um trabalho conferido, cada pagamento numa linha própria das contas. Uma casa só começa a ser construída quando os recursos dela estão garantidos.",
-          "Each trade on the market pays a fee in USDC. The fees pay people for work that has been checked, each payment its own line in the accounts. We start building a house only when its funding is secured."
+          "Cada negociação no mercado paga uma taxa. As taxas pagam quem fez um trabalho conferido, cada pagamento numa linha própria das contas. Uma casa só começa a ser construída quando os recursos dela estão garantidos.",
+          "Each trade on the market pays a fee. The fees pay people for work that has been checked, each payment its own line in the accounts. We start building a house only when its funding is secured."
         ]
       ],
       [

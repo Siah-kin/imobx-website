@@ -97,6 +97,28 @@
    }
   },
   {
+   "id": "ethereum",
+   "status": "draft",
+   "pt": {
+    "forms": [
+     "Ethereum"
+    ],
+    "meaning": "Uma blockchain pública que funciona desde 2015. As taxas da rede são pagas em ETH, a moeda própria do Ethereum."
+   },
+   "en": {
+    "forms": [
+     "Ethereum"
+    ],
+    "meaning": "A public blockchain that has run since 2015. Its network fees are paid in ETH, its own currency."
+   },
+   "nl": {
+    "forms": [
+     "Ethereum"
+    ],
+    "meaning": "Een openbare blockchain die sinds 2015 draait. De netwerkkosten worden betaald in ETH, de eigen valuta van Ethereum."
+   }
+  },
+  {
    "id": "wallet",
    "status": "draft",
    "pt": {
