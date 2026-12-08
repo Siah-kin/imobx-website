@@ -10,7 +10,7 @@
     },
     {
       "path": "rent-to-own.html",
-      "sha256": "7bfa7bbcbd24bc43dc03539af813dea0eaa6b3708d8a624a59530f31996ca179"
+      "sha256": "21d330363546a5bb09e0cda6175682aaca19efc0e9ac631038b6fa3cb03777c1"
     },
     {
       "path": "properties.html",
@@ -30,11 +30,11 @@
     },
     {
       "path": "project-reference-pt.pdf",
-      "sha256": "82df8f4eb5d862e17eef4b183d98ae682864db7fc03d2ef49d1e2e156cb7aeb0"
+      "sha256": "8da01b0d7af465d4c3879898c3e3b5128b5149dd66cfd97b97b17c55aca5d48b"
     },
     {
       "path": "project-reference-en.pdf",
-      "sha256": "f6bb1dfe910ad8cc9cda4f31f4fd855ad75ccd4d2e6eb1faaab7174f2f9324df"
+      "sha256": "c3ac462730e49f4ebbd4e208be519f4ce4d67ce52004ffd9df0b4411e8c8429f"
     },
     {
       "path": "reference.html",
@@ -42,7 +42,7 @@
     },
     {
       "path": "whitepaper.md",
-      "sha256": "2c8652b664cf613b4b7e413b186d20c50acf4dd03d2b15546eb296565f72e2c9"
+      "sha256": "ecb3f8c17205d64bcabefa8bdff3bd0c1a8d7e22d3bac7dad4805db6a5e1a809"
     },
     {
       "path": "whitepaper.html",
@@ -50,11 +50,11 @@
     },
     {
       "path": "whitepaper.pdf",
-      "sha256": "691a2ab0bca68e497774d61d17ad5e54c9f536c804eb08e6ed3a69a73b8402b7"
+      "sha256": "4bb4690ba9210612f04deb999a24b0555e74e2e31d931b1c6d9870d2986c70b0"
     },
     {
       "path": "devsheet.md",
-      "sha256": "ed9cd89e4e52ac0a733bf8b04aee1970d137b2f595c41395904f284ab851b5a0"
+      "sha256": "907d5f976f8f6f99b802683b8f2a9ac96bf8fd165dcf53d90b3abfe7254c8911"
     },
     {
       "path": "devsheet.html",
@@ -62,15 +62,15 @@
     },
     {
       "path": "devsheet.pdf",
-      "sha256": "ac6508cedb2810598994e9e1e47460c4a3db4003d13c08b1fb0a57338b4446ff"
+      "sha256": "fc570baf2b41c989f3ac7e4d6d5a4f7b3e71e3bf02776364a5c83cdb43a215bb"
     },
     {
       "path": "pitchdeck.json",
-      "sha256": "a6aaf8c43871533236f8a2e9b33594ce660e1ead0f195c8c9405b04b5d22e7cb"
+      "sha256": "859a49a69fe0abf107c2594bb9ab68e039680a6d6b2d3a2aa2f6de9852867680"
     },
     {
       "path": "pitchdeck.md",
-      "sha256": "0ad3c7dede2ef975da256d1328449e5735f3bade94ee90d3dd6c785c5555df89"
+      "sha256": "30dbe59861a366e2644895d519d21ca0617687ae6e8a40f9cd48a7298b70ebe5"
     },
     {
       "path": "pitchdeck.html",
@@ -78,11 +78,11 @@
     },
     {
       "path": "pitchdeck.pdf",
-      "sha256": "d49ed2348eae46befc70e662c3d3f71c8a6b6f2bacd7433974e8e294326024a7"
+      "sha256": "5217e293d4e53a462e5a688d64b22a47be90f15668d774a2d191e74632a812ff"
     },
     {
       "path": "pitchdeck.pptx",
-      "sha256": "5f978fc73efb65eace1f277b6869c8d1bdba140b7e02782e8d55706e9790aaed"
+      "sha256": "56f3624c9982825a123b9534c2b2a7aa9519a7d742ad269989e43130cc6ea6be"
     },
     {
       "path": "project-development.html",
@@ -90,7 +90,7 @@
     },
     {
       "path": "costs-and-funding.html",
-      "sha256": "ec75c9a0109b198de3eea85a83bb9093de5aeace4573fc924b21370a1d4a645a"
+      "sha256": "25ced4cdcf72779d21db5c4931dfb5e19cfa313a34484551e20583b307bfcb62"
     },
     {
       "path": "resources.html",
@@ -98,7 +98,7 @@
     },
     {
       "path": "model-guide.json",
-      "sha256": "b68f9d4b81ae558d84260ffcb0aae6049a275cede01eea30a84ca80cfa33a3ec"
+      "sha256": "b8c46b1707d70a9a574d4b427d3aee26657e018440b2bbee2d2d591c695c3e26"
     },
     {
       "path": "contact.html",
