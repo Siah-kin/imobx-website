@@ -30,11 +30,11 @@
     },
     {
       "path": "project-reference-pt.pdf",
-      "sha256": "28896a5a3e7a6ada21ed8b152d47dd4d2c03bdd2edc1f062b6d437f18e0a6e81"
+      "sha256": "a882106222befe9ea4e6e273611d66e8028399b79070d6297266d8c5fd6009ef"
     },
     {
       "path": "project-reference-en.pdf",
-      "sha256": "f2f897d3207f5acafa56cfe6468afb2fd8e29af3abf3788fc51b469de5e665c2"
+      "sha256": "b0cd71d62d977fd5232b45f78b3acf7190c3443cdeda35a625e1c522724663bd"
     },
     {
       "path": "reference.html",
@@ -50,7 +50,7 @@
     },
     {
       "path": "whitepaper.pdf",
-      "sha256": "40263ee707d98e4e5d0b37aa4dfc6336bc7fdc39bc8c249d5d1ed25e1bdf195b"
+      "sha256": "02f4e98d8fae8d53ea5842ae1a60a1346e27f43f706d539a3dc6e9d415a32949"
     },
     {
       "path": "devsheet.md",
@@ -62,7 +62,7 @@
     },
     {
       "path": "devsheet.pdf",
-      "sha256": "39d88ac8945409a84a7296d5c031dda5931a172af71da44d51c3d69f2f432f94"
+      "sha256": "0c4c443531209d5fc08f1b17a0b9fe63cf6b9c18554412379e5e747e4d288f0e"
     },
     {
       "path": "pitchdeck.json",
@@ -78,11 +78,11 @@
     },
     {
       "path": "pitchdeck.pdf",
-      "sha256": "8cd6c730bc450214a18838c254baee997c49738e9a2f03f9cd62d784be858df4"
+      "sha256": "d64c09fcdf5e1f38572fcf34eaa49479d70a9c5fd14c702bdb36e9bc8e16259f"
     },
     {
       "path": "pitchdeck.pptx",
-      "sha256": "2f0a894c92dbc1e67b5110de9702b3012321a4eb6a3541d97aaeb76ab036b055"
+      "sha256": "25765fc1296fc85dbf9afb602c0417a97d89e9bea1dab3b57de983030c5fccac"
     },
     {
       "path": "project-development.html",
