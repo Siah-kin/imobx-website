@@ -166,7 +166,7 @@ Families join IMOBX as members. The token is a planned self-compounding communit
 
 
 
-- Each trade would pay a fee: 14% on Arctide, plus its own 0.25%, and 11% on Argus.
+- Each trade would pay a fee: up to 14% on Arctide, plus Arctide’s own 0.25%, or a fixed US$10 on a buy and US$15 on a sell in IMOBX’s own design.
 
 - Each fee would go 45% to wages and 35% to the trading pool; the rest, 20%, is still to be decided.
 

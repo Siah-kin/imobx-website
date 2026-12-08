@@ -152,21 +152,21 @@
      "taxas de negociação",
      "taxa de negociação"
     ],
-    "meaning": "Uma pequena cobrança feita a cada vez que alguém compra ou vende um token."
+    "meaning": "Uma cobrança feita a cada vez que alguém compra ou vende um token."
    },
    "en": {
     "forms": [
      "trading fees",
      "trading fee"
     ],
-    "meaning": "A small charge made each time someone buys or sells a token."
+    "meaning": "A charge made each time someone buys or sells a token."
    },
    "nl": {
     "forms": [
      "handelskosten",
      "transactiekosten"
     ],
-    "meaning": "Een kleine heffing, elke keer dat iemand een token koopt of verkoopt."
+    "meaning": "Een heffing, elke keer dat iemand een token koopt of verkoopt."
    }
   },
   {

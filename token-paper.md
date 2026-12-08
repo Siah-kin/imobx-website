@@ -23,9 +23,9 @@ Most token projects raise funds by selling tokens to early investors or by creat
 
 ## Where each trade's fee goes
 
-Each trade pays a fee. The token would first trade on Arctide, where the fee is 14% of the amount. Arctide adds its own 0.25%. A second exchange, Argus, charges 11% and keeps 30% of it.
+Each trade pays a fee. We are weighing two ways to set it. The token would first trade on Arctide, where the fee would be a share of each trade, at most 14%. Arctide adds its own 0.25%. In IMOBX’s own design, the fee is fixed: US$10 on a buy and US$15 on a sell, whatever the size of the trade.
 
-On Arctide, the 14% divides this way:
+Either way, each fee divides in the same shares. On Arctide at 14%, it divides this way:
 
 - 45% pays wages for the people hired to do the community's work.
 - 35% goes to the pool. The pool is the shared reserve through which the token changes hands.

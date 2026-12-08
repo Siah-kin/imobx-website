@@ -2845,8 +2845,8 @@
           "Volume."
         ],
         [
-          "Cada negociação no mercado paga uma pequena taxa em USDC. As taxas pagam quem fez um trabalho conferido, cada pagamento numa linha própria das contas. Uma casa só começa a ser construída quando os recursos dela estão garantidos.",
-          "Each trade on the market pays a small fee in USDC. The fees pay people for work that has been checked, each payment its own line in the accounts. We start building a house only when its funding is secured."
+          "Cada negociação no mercado paga uma taxa em USDC. As taxas pagam quem fez um trabalho conferido, cada pagamento numa linha própria das contas. Uma casa só começa a ser construída quando os recursos dela estão garantidos.",
+          "Each trade on the market pays a fee in USDC. The fees pay people for work that has been checked, each payment its own line in the accounts. We start building a house only when its funding is secured."
         ]
       ],
       [
@@ -2945,8 +2945,8 @@
       "How does the token sustain the work?"
     ],
     "loop_intro": [
-      "Cada negociação no mercado paga uma pequena taxa. As taxas pagam trabalho conferido. Esse trabalho acrescenta serviços que membros e quem tem o token podem usar. O preço do token fica com o mercado.",
-      "Each trade on the market pays a small fee. Fees pay for checked work. That work adds services members and token holders can use. The token’s price is left to the market."
+      "Cada negociação no mercado paga uma taxa. As taxas pagam trabalho conferido. Esse trabalho acrescenta serviços que membros e quem tem o token podem usar. O preço do token fica com o mercado.",
+      "Each trade on the market pays a fee. Fees pay for checked work. That work adds services members and token holders can use. The token’s price is left to the market."
     ],
     "bridge_more": [
       [

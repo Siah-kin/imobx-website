@@ -99,7 +99,7 @@ Payments credited toward a family’s purchase are a commitment under its agreem
 
 Once the IMOBX housing cooperative is registered, it will fund the first house through a crowdfunding campaign in reais on a Brazilian platform such as Benfeitoria, then funding linked to UN Sustainable Development Goal 11, and other grants. The campaign runs before the token launches, its backers receive ordinary rewards and never tokens, and the two are always presented separately. Founders, partners and donors can add to it through the routes in section 4. We start building a house only when its funding is secured.
 
-The IMOBX token would add to the houses budget over time. Each trade of the token would pay a fee in USDC, a digital dollar: 14% on Arctide, an exchange on the Arc network, plus Arctide’s own 0.25%, and 11% on Argus, a second exchange, which keeps 30% of its fee. Buyers’ payments would go into the token’s trading pool, so this fee would be the community’s only income from the token.
+The IMOBX token would add to the houses budget over time. Each trade of the token would pay a fee in USDC, a digital dollar. We are weighing two ways to set it. On Arctide, an exchange on the Arc network, the fee would be a share of each trade, at most 14%, plus Arctide’s own 0.25%. In IMOBX’s own design, the fee would be fixed: US$10 on a buy and US$15 on a sell. Buyers’ payments would go into the token’s trading pool, so this fee would be the community’s only income from the token.
 
 Each fee would be split three ways. 45% would pay wages for the people hired to do the community’s work. 35% would go to the trading pool, the shared reserve through which the token changes hands. The rest, 20% of each fee, is still to be decided.
 

@@ -105,7 +105,7 @@ A builder needs to know that a house is paid for before work starts. The first h
 
 ### The token’s trading fee
 
-Over time, the IMOBX token would add to the houses budget. It is planned as a self-compounding community-funding token with a fixed supply of 1,000,000 tokens. Buyers’ payments would go into the token’s trading pool in exchange for tokens, and none of them would reach IMOBX. The community’s income would be the fee on every trade: 14% on Arctide, plus Arctide’s own 0.25%, and 11% on Argus, which keeps 30% of it.
+Over time, the IMOBX token would add to the houses budget. It is planned as a self-compounding community-funding token with a fixed supply of 1,000,000 tokens. Buyers’ payments would go into the token’s trading pool in exchange for tokens, and none of them would reach IMOBX. The community’s income would be the fee on every trade. We are weighing two ways to set it: on Arctide, a share of each trade of at most 14%, plus Arctide’s own 0.25%; or, in IMOBX’s own design, a fixed US$10 on a buy and US$15 on a sell.
 
 Each fee would be split three ways. 45% would pay wages for the people hired to do the community’s work. 35% would go to the trading pool. The rest, 20% of each fee, is still to be decided. When IMOBX puts in the pool’s starting funds, it would hold three quarters of the pool, so three quarters of that 35% would go to new houses. If the token opens instead with a sale on Arctide’s bonding curve, Arctide would receive that part, and new houses would receive the share earned by funds IMOBX adds to the pool itself. The [Self-compounding page](self-compounding.html) explains the token and its four V’s: Volume, Verify, Vote and Vow.
 
