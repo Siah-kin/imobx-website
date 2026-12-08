@@ -23,7 +23,7 @@ Most token projects raise funds by selling tokens to early investors or by creat
 
 ## Where each trade's fee goes
 
-Each trade would pay a fee. Two options for setting it are open. If the token trades on Arctide, the fee would be a share of each trade, at most 14%, plus Arctide’s own 0.25%. In IMOBX’s own design, the fee would be fixed: US$10 on a buy and US$15 on a sell, whatever the size of the trade.
+Each trade would pay a fee. We have not chosen yet how to set it. If the token trades on Arctide, the fee would be a share of each trade, at most 14%, plus Arctide’s own 0.25%. In IMOBX’s own design, the fee would be fixed. A buy would pay US$10 and a sell would pay US$15, whatever the size of the trade.
 
 Either way, each fee would be split the same way. On Arctide at 14%, it would divide like this:
 
