@@ -10,7 +10,7 @@
     },
     {
       "path": "rent-to-own.html",
-      "sha256": "21d330363546a5bb09e0cda6175682aaca19efc0e9ac631038b6fa3cb03777c1"
+      "sha256": "5e022713484f294a3ed4e661201e9e2061c3da0261a5be4b07c1254670d36001"
     },
     {
       "path": "properties.html",
@@ -30,11 +30,11 @@
     },
     {
       "path": "project-reference-pt.pdf",
-      "sha256": "bbd3eb92070ff0983a5d5b03c550007aa79181180360ce592c05ddf8457d4782"
+      "sha256": "aabf9cf5b92600f13267a4dafc6db41ba928f1c81727c8fadcd790d37dd80902"
     },
     {
       "path": "project-reference-en.pdf",
-      "sha256": "eed8927e99061bfc64380b57f667625c7a628de9c2c7ed922b32ef53ba11e64e"
+      "sha256": "8971aef0b976231b3cd69c8f13d5abf6174fd66deb99a93caacd27ec808e427c"
     },
     {
       "path": "reference.html",
@@ -50,7 +50,7 @@
     },
     {
       "path": "whitepaper.pdf",
-      "sha256": "2bb7e5c7a8b6ed89b2e8e954f1d1fa12160bca303c3910232dd1749f8646db3e"
+      "sha256": "450892240618d8813f4584841fdf362c78a8cc23bf3d2a5d15b7cc46e9401633"
     },
     {
       "path": "devsheet.md",
@@ -62,7 +62,7 @@
     },
     {
       "path": "devsheet.pdf",
-      "sha256": "1cc64bac20adbfb0dd000eb77adb0e80a12bef383fbf15e3683d0e3132bb4a42"
+      "sha256": "faf9fba1853ebe2778d1f01f1feeb1e03b657a4b693998fe8a3e14bc6416fc1d"
     },
     {
       "path": "pitchdeck.json",
@@ -78,11 +78,11 @@
     },
     {
       "path": "pitchdeck.pdf",
-      "sha256": "34dd8445bdf70a51aa4e19e950307e4f152f86259bf68fe32d1e67a23c713b3c"
+      "sha256": "50982082b0f691a9742cf2227cd663cf994305961ace2608b0b561e45e4b4c9c"
     },
     {
       "path": "pitchdeck.pptx",
-      "sha256": "c291eee9fe5e4f68fa9c8c1c5c6bcfb273ff2f1f0b3e5f9a53c3fca82e82ceb2"
+      "sha256": "1598f5da1499ae8608746d8c9bf0450e938c2889f67b338550ec45a8ed872c36"
     },
     {
       "path": "project-development.html",
@@ -90,7 +90,7 @@
     },
     {
       "path": "costs-and-funding.html",
-      "sha256": "25ced4cdcf72779d21db5c4931dfb5e19cfa313a34484551e20583b307bfcb62"
+      "sha256": "c7025ce156f084e759d0fe9f1f33fef0002c190ee01ba20109c9dcd88d821369"
     },
     {
       "path": "resources.html",
