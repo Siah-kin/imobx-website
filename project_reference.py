@@ -103,9 +103,10 @@ def write_manifest(root):
              'project-reference.json', 'project-reference-pt.md', 'project-reference-en.md',
              'project-reference-pt.pdf', 'project-reference-en.pdf', 'reference.html',
              'whitepaper.md', 'whitepaper.html', 'whitepaper.pdf', 'devsheet.md', 'devsheet.html', 'devsheet.pdf',
+             'token-paper.md', 'token-paper.pdf',
              'pitchdeck.json', 'pitchdeck.md', 'pitchdeck.html', 'pitchdeck.pdf', 'pitchdeck.pptx',
              'project-development.html', 'costs-and-funding.html', 'resources.html', 'model-guide.json',
-             'contact.html', 'contact-routes.json', 'assets/contact.js', 'assets/contact.css']
+             'contact.html', 'contact-routes.json', 'media-kit.zip', 'assets/contact.js', 'assets/contact.css']
     data = {'version': VERSION, 'reviewed': REVIEW_DATE, 'status': 'Project proposal; no investment offer',
             'reference': 'reference.html',
             'files': [{'path': name, 'sha256': hashlib.sha256((root / name).read_bytes()).hexdigest()}

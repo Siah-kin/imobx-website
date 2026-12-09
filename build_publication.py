@@ -732,7 +732,6 @@ add_ground_line(ROOT)
 add_seo(ROOT)
 add_dutch(ROOT)
 add_responsive_images(ROOT)
-write_manifest(ROOT)
 
 
 def archive(name, paths, introduction):
@@ -745,6 +744,9 @@ def archive(name, paths, introduction):
 logo_paths = ['assets/imobx-logo-light.png', 'assets/imobx-logo-dark.jpg', 'assets/imobx-logo-light-source.webp']
 archive('media-kit.zip', ['media-kit.md', 'brand-colors.json', 'DESIGN.md'] + logo_paths,
         'IMOBX media kit v0.3 / 13 November 2026\nLogo artwork, colours, image sources and project descriptions.\nRead media-kit.md for the project status and available assets.\n')
+# The manifest sits between the two archives: media-kit.zip must be built before its hash is taken, and
+# imobx-documents.zip must carry the final manifest. imobx-documents.zip is not listed, because it contains the manifest.
+write_manifest(ROOT)
 archive('imobx-documents.zip', ['whitepaper.pdf', 'whitepaper.md', 'pitchdeck.pdf', 'pitchdeck.pptx',
         'pitchdeck.md', 'pitchdeck.json', 'devsheet.pdf', 'devsheet.md', 'token-paper.pdf', 'token-paper.md', 'project-development.html', 'costs-and-funding.html', 'model-guide.json',
         'project-reference.json', 'project-reference-pt.md', 'project-reference-en.md', 'publication-manifest.json', 'contact-routes.json',
