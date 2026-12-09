@@ -33,7 +33,7 @@ Either way, each fee would be split the same way:
 
 For a US$1,000 buy, a fee that is a share of the trade, at 5%, would be US$50: US$22.50 for wages, US$17.50 for the pool and US$10.00, the rest, still to be decided. A fixed fee of US$10 would divide into US$4.50 for wages, US$3.50 for the pool and US$2.00, the rest.
 
-With a share of the trade, a large trade would pay more dollars. With a fixed fee, every trade would pay the same dollars, so the fee would be a bigger share of a small trade and a smaller share of a large one. On a US$100 buy, a 5% share would be US$5 and the fixed fee US$10 (10%). On a US$50,000 buy, a 5% share would be US$2,500 and the fixed fee US$10 (0.02%).
+With a share of the trade, a large trade would pay more dollars. With a fixed fee, the dollars would stay the same whatever the size of the trade, one amount for buys and one for sells, so the fee would be a bigger share of a small trade and a smaller share of a large one. On a US$100 buy, a 5% share would be US$5 and the fixed fee US$10 (10%). On a US$50,000 buy, a 5% share would be US$2,500 and the fixed fee US$10 (0.02%).
 
 When IMOBX puts in the pool's starting funds, it would hold three quarters of the pool, and its part of the pool's share would go to new houses: US$13.13 of the US$17.50 pool share with a share of the trade, and US$2.63 of the US$3.50 with the fixed fee. The rest, US$4.37 and US$0.87, would go to people who add their own funds to the pool.
 
