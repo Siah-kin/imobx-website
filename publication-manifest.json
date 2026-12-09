@@ -30,11 +30,11 @@
     },
     {
       "path": "project-reference-pt.pdf",
-      "sha256": "aabf9cf5b92600f13267a4dafc6db41ba928f1c81727c8fadcd790d37dd80902"
+      "sha256": "4e3c305e67a56906845177ca4b97418de387280dc78087f3f76ded3f916e62fd"
     },
     {
       "path": "project-reference-en.pdf",
-      "sha256": "8971aef0b976231b3cd69c8f13d5abf6174fd66deb99a93caacd27ec808e427c"
+      "sha256": "45d65c117ade35c513470b44514d927ce43160756c05ec8e127b3ffaaeaf2727"
     },
     {
       "path": "reference.html",
@@ -50,7 +50,7 @@
     },
     {
       "path": "whitepaper.pdf",
-      "sha256": "450892240618d8813f4584841fdf362c78a8cc23bf3d2a5d15b7cc46e9401633"
+      "sha256": "d54fad362f1697fdce13adf75e9db5bf96705afbca191a176303330adf933b42"
     },
     {
       "path": "devsheet.md",
@@ -62,7 +62,15 @@
     },
     {
       "path": "devsheet.pdf",
-      "sha256": "faf9fba1853ebe2778d1f01f1feeb1e03b657a4b693998fe8a3e14bc6416fc1d"
+      "sha256": "a062c27b83686e220507827ba3dd57c4ab79b0a4c7c9c17d7aabf228da011a3c"
+    },
+    {
+      "path": "token-paper.md",
+      "sha256": "da26911e485f9d29b0b4f1ec38a1f0123548295b2f56826c6525710893db6a33"
+    },
+    {
+      "path": "token-paper.pdf",
+      "sha256": "0d4aa1b39bbef9aba27580c127490e700bb7fe0f3f32669e25288c5423668773"
     },
     {
       "path": "pitchdeck.json",
@@ -78,11 +86,11 @@
     },
     {
       "path": "pitchdeck.pdf",
-      "sha256": "50982082b0f691a9742cf2227cd663cf994305961ace2608b0b561e45e4b4c9c"
+      "sha256": "ff37220240dead9d401349ea323231ff2e5c46d5f6d0eac0ec39056af6d628ba"
     },
     {
       "path": "pitchdeck.pptx",
-      "sha256": "1598f5da1499ae8608746d8c9bf0450e938c2889f67b338550ec45a8ed872c36"
+      "sha256": "4b30895b4bbad32542f436f1fb9cd791a37ff70cbcc861ad21fe9f8131df5fa9"
     },
     {
       "path": "project-development.html",
@@ -107,6 +115,10 @@
     {
       "path": "contact-routes.json",
       "sha256": "0baa7fc9975df36b2b8c523ddf59248ca7e3d68e64a68f1992bc18a9ae273236"
+    },
+    {
+      "path": "media-kit.zip",
+      "sha256": "fd75a17ff6564121177ba4720ea49885c3f958396ec325b79977e001529aa0c0"
     },
     {
       "path": "assets/contact.js",
