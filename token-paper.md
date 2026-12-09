@@ -23,7 +23,7 @@ Most token projects raise funds by selling tokens to early investors or by creat
 
 ## Where each trade's fee goes
 
-Each trade would pay a fee. We have not chosen yet how to set it. If the token trades on Arctide, the fee would be a share of each trade, at most 14%, plus Arctide’s own 0.25%. In IMOBX’s own design, the token would have its own pool on Ethervista, an exchange on the Ethereum network. There the fee would be fixed. A buy would pay US$10 and a sell would pay US$15, whatever the size of the trade. The fee would be paid in ETH, Ethereum’s own currency. Ethervista’s own fee and Ethereum’s network fee would come on top.
+Each trade would pay a fee. We have not chosen yet how to set it. If the token trades on Arctide, the fee would be a share of each trade, at most 14%, plus Arctide’s own 0.25%. In IMOBX’s own design, the token would have its own pool on Ethervista, an exchange on the Ethereum network. There the fee would be fixed. A buy would pay US$10 and a sell would pay US$15, whatever the size of the trade. The fee would be paid in ETH, Ethereum’s own currency. Ethereum’s network fee would come on top.
 
 Either way, each fee would be split the same way. On Arctide at 14%, it would divide like this:
 

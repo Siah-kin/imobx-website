@@ -166,7 +166,7 @@ Families join IMOBX as members. The token is a planned self-compounding communit
 
 
 
-- Each trade would pay a fee. Two options are open: up to 14% on Arctide, plus Arctide’s own 0.25%, or a fixed US$10 on a buy and US$15 on a sell, paid in ETH, in IMOBX’s own pool on Ethervista, on Ethereum.
+- Each trade would pay a fee. Two options are open: up to 14% on Arctide, plus Arctide’s own 0.25%, or a fixed US$10 on a buy and US$15 on a sell in IMOBX’s own pool on Ethervista, paid in ETH.
 
 - Each fee would go 45% to wages and 35% to the trading pool; the rest, 20%, is still to be decided.
 
@@ -178,7 +178,7 @@ Source: [CVM Guidance Opinion 40](https://conteudo.cvm.gov.br/legislacao/parecer
 
 Source: [IMOBX: the Self-compounding page](https://imobx.org/self-compounding.html). Sets out the token’s fee, where it goes and the four V’s as the project describes them.
 
-**Presenter notes:** The first house is funded outside the token: once the IMOBX housing cooperative is registered, it will run a crowdfunding campaign in reais and apply for grants. The campaign runs before the token launches, its backers receive ordinary rewards and never tokens, and the two are always presented separately. The fee would add to the houses budget over time. On Arctide it would be paid in USDC. In IMOBX’s own pool on Ethervista it would be paid in ETH, and Ethervista’s own fee and Ethereum’s network fee would come on top. Buyers’ payments would go into the trading pool, so none of them would reach IMOBX. The rest, 20% of each fee, is still to be decided. When IMOBX puts in the pool’s starting funds, it would hold three quarters of the pool, so three quarters of the 35% would go to new houses; if the token opens with a sale on Arctide’s bonding curve, that part would go to Arctide. Volume: the fees would give the community an income of its own. Verify: anyone could check where each fee went and which role approved it. Vote: on the token’s own rules, weight would come mainly from work others have confirmed; members’ decisions stay one member, one vote. Vow: the commitments no vote can break, starting with each family’s housing agreement. We start building a house only when its funding is secured.
+**Presenter notes:** The first house is funded outside the token: once the IMOBX housing cooperative is registered, it will run a crowdfunding campaign in reais and apply for grants. The campaign runs before the token launches, its backers receive ordinary rewards and never tokens, and the two are always presented separately. The fee would add to the houses budget over time. On Arctide it would be paid in USDC. In IMOBX’s own pool on Ethervista it would be paid in ETH, and Ethereum’s network fee would come on top. Buyers’ payments would go into the trading pool, so none of them would reach IMOBX. The rest, 20% of each fee, is still to be decided. When IMOBX puts in the pool’s starting funds, it would hold three quarters of the pool, so three quarters of the 35% would go to new houses; if the token opens with a sale on Arctide’s bonding curve, that part would go to Arctide. Volume: the fees would give the community an income of its own. Verify: anyone could check where each fee went and which role approved it. Vote: on the token’s own rules, weight would come mainly from work others have confirmed; members’ decisions stay one member, one vote. Vow: the commitments no vote can break, starting with each family’s housing agreement. We start building a house only when its funding is secured.
 
 
 
