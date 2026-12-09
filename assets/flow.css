@@ -281,8 +281,8 @@
 .v-line-item>.v-title,.v-line-item>.v-line{display:block}
 .v-line-item{padding-bottom:12px}
 
-/* The self-compounding token page (owner, 1 Nov): a US$100 trade splits into its parts as the reader arrives. */
-.fee-bar{margin:18px 0 22px;max-width:720px}
+/* The self-compounding token page (owner, 1 Nov): a buy splits into its parts as the reader arrives. 9 Dec: a comparison table for the two fee options sits above it. */
+.fee-bar,.fee-compare{margin:18px 0 22px;max-width:720px}
 .fee-track{display:flex;height:30px;border-radius:6px;overflow:hidden;background:#E3EEF2}
 .fee-seg{display:block;height:100%;width:var(--w)}
 .fee-ready .fee-seg,.js-fee .fee-seg{width:0;transition:width 1.1s ease var(--d)}
@@ -291,6 +291,9 @@
 .fee-table{width:100%;border-collapse:collapse;margin-top:12px}
 .fee-table th,.fee-table td{padding:7px 4px;border-bottom:1px solid #E3EEF2;text-align:left;font-weight:400}
 .fee-table td{text-align:right;white-space:nowrap}
+.fee-table thead th{font-size:14px;line-height:1.35;font-weight:600;text-align:right;vertical-align:bottom;padding-bottom:8px}
+.fee-table thead th:first-child{text-align:left}
+.fee-compare .fee-table{margin-top:0}
 .fee-total th,.fee-total td{font-weight:600}
 .fee-bar figcaption{margin-top:10px;max-width:36em}
 .fee-key{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
