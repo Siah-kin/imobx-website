@@ -295,7 +295,7 @@
 .fee-table thead th:first-child{text-align:left}
 .fee-compare .fee-table{margin-top:0}
 .fee-total th,.fee-total td{font-weight:600}
-.fee-bar figcaption{margin-top:10px;max-width:36em}
+.fee-bar figcaption,.fee-compare figcaption{margin-top:10px;max-width:36em}
 .fee-key{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 @media (prefers-reduced-motion: reduce){.js-fee .fee-seg{width:var(--w);transition:none}}
 

@@ -23,7 +23,7 @@ Most token projects raise funds by selling tokens to early investors or by creat
 
 ## Where each trade's fee goes
 
-Each trade would pay a fee. We have not chosen yet how to set it. If the token trades on Arctide, the fee would be a share of each trade, at most 14%, plus Arctide’s own 0.25%. The examples below use 5%. In IMOBX’s own design, the token would have its own pool on Ethervista, an exchange on the Ethereum network. There the fee would be fixed. A buy would pay US$10 and a sell would pay US$15, whatever the size of the trade. The fee would be paid in ETH, Ethereum’s own currency. Ethereum’s network fee would come on top.
+Each trade would pay a fee. We have not chosen yet how to set it. If the token trades on Arctide, the fee would be a share of each trade, at most 14%, plus Arctide’s own 0.25%. The examples below use 5%, a figure inside that limit. In IMOBX’s own design, the token would have its own pool on Ethervista, an exchange on the Ethereum network. There the fee would be fixed. A buy would pay US$10 and a sell would pay US$15, whatever the size of the trade. The fee would be paid in ETH, Ethereum’s own currency. Ethereum’s network fee would come on top.
 
 Either way, each fee would be split the same way:
 
@@ -31,9 +31,11 @@ Either way, each fee would be split the same way:
 - 35% would go to the pool. The pool is the shared reserve through which the token changes hands.
 - The rest, 20%, is still to be decided.
 
-For a US$1,000 buy, a fee that is a share of the trade, at 5%, would be US$50: US$22.50 for wages, US$17.50 for the pool and US$10.00, the rest, still to be decided. A fixed fee of US$10 would divide into US$4.50, US$3.50 and US$2.00. A share of the trade would cost a large trade more in dollars. A fixed fee would cost the same dollars at any size, so a small trade would pay a bigger share and a large trade a smaller one. On a US$100 buy, a 5% share would be US$5 and the fixed fee US$10 (10%). On a US$50,000 buy, a 5% share would be US$2,500 and the fixed fee US$10 (0.02%).
+For a US$1,000 buy, a fee that is a share of the trade, at 5%, would be US$50: US$22.50 for wages, US$17.50 for the pool and US$10.00, the rest, still to be decided. A fixed fee of US$10 would divide into US$4.50 for wages, US$3.50 for the pool and US$2.00, the rest.
 
-When IMOBX puts in the pool's starting funds, it would hold three quarters of the pool, and its part of the pool's share would go to new houses (US$13.13 with a share of the trade, US$2.63 with the fixed fee). The rest (US$4.37 and US$0.87) would go to people who add their own funds to the pool.
+With a share of the trade, a large trade would pay more dollars. With a fixed fee, every trade would pay the same dollars, so the fee would be a bigger share of a small trade and a smaller share of a large one. On a US$100 buy, a 5% share would be US$5 and the fixed fee US$10 (10%). On a US$50,000 buy, a 5% share would be US$2,500 and the fixed fee US$10 (0.02%).
+
+When IMOBX puts in the pool's starting funds, it would hold three quarters of the pool, and its part of the pool's share would go to new houses: US$13.13 of the US$17.50 pool share with a share of the trade, and US$2.63 of the US$3.50 with the fixed fee. The rest, US$4.37 and US$0.87, would go to people who add their own funds to the pool.
 
 ## How the token would open
 
